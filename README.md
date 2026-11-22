@@ -101,5 +101,5 @@ host('staging')
 
 ## Changelog
 
-See [CHANGELOG.rst](https://github.com/sourcebroker/deployer-typo3-database/blob/master/CHANGELOG.rst)
+See [CHANGELOG.md](https://github.com/sourcebroker/deployer-typo3-database/blob/main/CHANGELOG.md)
 
